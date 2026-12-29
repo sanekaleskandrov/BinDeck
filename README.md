@@ -1,0 +1,63 @@
+# BinDeck · Cardputer ADV
+
+An English microSD launcher for **M5Stack Cardputer ADV (K132-Adv)**. Browse
+ESP32-S3 RAM apps with the keyboard, check the selected image, then start
+it in SRAM. No Wi-Fi, desktop service, or messaging accounts required.
+
+| Library | Launch confirmation |
+|---|---|
+| ![RAM library](screens/library.png) | ![Launch dialog](screens/launch.png) |
+
+These are desktop renders of the actual 240×135 scanline UI at 3× scale,
+using sample filenames. [Verification](screens/verify.png) ·
+[Empty card](screens/empty.png) · [Integrity failure](screens/error.png)
+
+## Try the English build
+
+1. Download [BD-EN.bin](Firmware/BD-EN.bin) and optionally [HELLO.bin](Firmware/HELLO.bin).
+   Copy them into `/Firmware` on a FAT32 SDHC/SDXC card. Keep the filenames.
+2. Eject the card cleanly. In an existing DeckDuo installation press **1**,
+   select **BD-EN.bin** in the old BinDeck menu and press **Enter** twice.
+   The same image can be started from the ESP32-S3 ROM downloader with
+   `python -m esptool --chip esp32s3 --port PORT --no-stub load-ram Firmware/BD-EN.bin`.
+3. Use **W/S** to move, **A/D** to jump four entries, **Enter** to inspect,
+   **Enter** again to run, **Backspace** to cancel, **R** to rescan.
+   Try **HELLO.bin**, then use **A/D** to move the block.
+
+This is a RAM application, not an installer or a replacement for the
+DeckDuo boot partition. Power cycling restores your normal startup.
+The loader only reads the SD card. It lists compatible headers among the
+first 100 `.bin` entries in `/Firmware`, skips itself and flash apps,
+and checks segments, entry point, checksum and SHA-256 before jumping.
+Integrity checks do not authenticate the publisher. Run trusted apps only.
+
+## Build and test
+
+Python 3.10+, `pip install esptool==5.7.0 pillow`, ESP-IDF **v5.5.2** source
+tree and Espressif Xtensa **14.2.0_20241119** tools. Set `IDF_PATH` to
+the IDF root and put `xtensa-esp32s3-elf-gcc` and `objcopy` on PATH
+(or set `CROSS_COMPILE` to the full tool prefix including the final `-`).
+Use a C compiler for the preview (`CC` defaults to `cc`). Tested on Windows.
+
+```shell
+python build.py --preview
+python build.py --hello
+python build.py
+python check.py Firmware/HELLO.bin Firmware/BD-EN.bin
+```
+
+`--preview` checks menu transitions and regenerates the screenshots.
+`build.py` places the resident loader above the app's RAM window, then
+embeds it in a small relocation stage. It never opens a serial port.
+The two images passed desktop image checks. Hardware execution of this
+English build is pending.
+
+## Develop
+
+- [Write your first RAM port](PORTING.md) · [Руководство на русском](PORTING.ru.md)
+- [Porting skill](.opencode/skills/bindeck-port/SKILL.md) · [Release skill](.opencode/skills/bindeck-release/SKILL.md)
+- [Cardputer ports](https://github.com/sanekaleskandrov/Cardputer-Ports) · [reVC-ADV fork](https://github.com/sanekaleskandrov/reVC-ADV/tree/cardputer-adv/Cardputer)
+
+Board drivers, FAT reader and image parser come from the Cardputer ADV
+project snapshots. Window handlers are extracted at build time from
+Espressif's [ESP-IDF](https://github.com/espressif/esp-idf/tree/v5.5.2/components/xtensa).
