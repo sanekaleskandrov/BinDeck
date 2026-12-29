@@ -10,12 +10,12 @@ BinDeck — англоязычный лаунчер для **M5Stack Cardputer A
 
 | Библиотека | Подтверждение запуска |
 |---|---|
-| ![Список RAM-приложений](screens/library.png) | ![Проверка выбранного файла](screens/launch.png) |
+| ![Игры в DeckDuo](screens/deck-library.png) | ![Запуск выбранной игры](screens/deck-launch.png) |
 
-Кадры получены на ПК с помощью того же построчного рендера, что и на устройстве.
-Экран 240×135 увеличен втрое, имена файлов приведены для примера.
-[Проверка образа](screens/verify.png) · [Пустая карта](screens/empty.png) ·
-[Ошибка целостности](screens/error.png)
+Кадры **тестовой сборки DeckDuo** получены на ПК и увеличены втрое.
+[Проверка образа](screens/deck-verify.png) · [Пустая карта](screens/deck-empty.png) ·
+[Ошибка целостности](screens/deck-error.png). В отдельном релизе v0.1.0
+остался [прежний список файлов](screens/library.png).
 
 ## DeckDuo · Первая настройка
 
@@ -65,9 +65,10 @@ SA-STATE, BRM-RAM, Signal Grid и VC3D. Встроенный GD переведё
 **GET** — установка на microSD, **ON SD** — файл уже есть, **Local** —
 локальная версия защищена от замены. При запуске и обновлении каталога
 DeckDuo автоматически обновляет распознанные официальные сборки. Игры
-из форков появляются с пометкой **Community**. Для установки данных SA-STATE,
-VC3D и BRM запусти [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md)
-на ПК со своими архивами. Установленные приложения
+из форков появляются с пометкой **Community**. В списке **A** выбирает GitHub
+(по умолчанию). Signal Grid скачивается полностью. Для SA-STATE, VC3D и BRM
+нужны свои данные на карте или в [репозитории GitHub](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/GITHUB.ru.md).
+**D** разрешает передачу через [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md) с ПК. Установленные приложения
 открываются в BinDeck. Отдельный **BD-EN.bin** ниже — офлайн-библиотека.
 
 ## Как запустить

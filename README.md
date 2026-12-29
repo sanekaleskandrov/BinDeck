@@ -10,11 +10,12 @@ it in SRAM. No Wi-Fi, desktop service, or messaging accounts required.
 
 | Library | Launch confirmation |
 |---|---|
-| ![RAM library](screens/library.png) | ![Launch dialog](screens/launch.png) |
+| ![DeckDuo game library](screens/deck-library.png) | ![Launch dialog](screens/deck-launch.png) |
 
-These are desktop renders of the actual 240×135 scanline UI at 3× scale,
-using sample filenames. [Verification](screens/verify.png) ·
-[Empty card](screens/empty.png) · [Integrity failure](screens/error.png)
+Desktop renders of the **DeckDuo development build**, enlarged 3×.
+[Verification](screens/deck-verify.png) · [Empty card](screens/deck-empty.png) ·
+[Integrity failure](screens/deck-error.png). The standalone v0.1.0 download
+uses the [older file list](screens/library.png).
 
 ## DeckDuo · First run
 
@@ -66,8 +67,10 @@ On a game's page use **A/D** to browse the screenshots, **Space** for
 **GET** installs a RAM app on microSD, **ON SD** marks an existing file,
 and **Local** protects an unrecognised or newer image. Recognised official games
 update automatically at startup and on refresh. Forks are marked **Community**.
-[DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store)
-provides SA-STATE, VC3D and BRM files over LAN from your own ZIPs. BinDeck
+In the catalogue **A** selects GitHub only (default). Signal Grid is complete.
+SA-STATE, VC3D and BRM use your data on microSD or a
+[GitHub mirror](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/GITHUB.md).
+**D** enables [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store) for PC transfers. BinDeck
 opens the installed apps. The standalone **BD-EN.bin** below is the offline library.
 
 ## Try the English build
