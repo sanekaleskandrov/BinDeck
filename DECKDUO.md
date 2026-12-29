@@ -1,9 +1,13 @@
-# DeckDuo 0.2.0-beta.5 · Cardputer ADV
+# DeckDuo 0.2.0-beta.6 · Cardputer ADV
 
-[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.5) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
+[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.6) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
 
-The store now has eight games. Beta 5 adds [POSTAL Plus](screens/store-postal.png).
-Press **4 → W → Enter → Enter** to install. Data goes in `/Games/P1`. Existing `GAME.SAV`
+**Beta 6: live store.** New games, icons, backgrounds and screenshots no longer need a firmware build.
+Press **4** or refresh the store with **R**. Artwork is cached in `/DECKSHOP/ART` on microSD.
+The last downloaded catalogue is available offline. Online startup refreshes installed game cards.
+[Add a game to the repository](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/LIVE.md).
+
+Select [POSTAL Plus](screens/store-postal.png) and press **Enter** twice to install. Data goes in `/Games/P1`. Existing `GAME.SAV`
 progress is preserved. Watch **7 → POSTAL.MP4** from the media archive.
 
 Also available: [Wheelie Challenge](screens/store-wc.png),

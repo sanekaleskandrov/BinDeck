@@ -1,9 +1,14 @@
-# DeckDuo 0.2.0-beta.5 · Cardputer ADV
+# DeckDuo 0.2.0-beta.6 · Cardputer ADV
 
-[English](DECKDUO.md) · [Скачать прошивку](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.5) · [Попробовать меню](https://sanekaleskandrov.github.io/ru/screenshots/)
+[English](DECKDUO.md) · [Скачать прошивку](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.6) · [Попробовать меню](https://sanekaleskandrov.github.io/ru/screenshots/)
 
-В магазине восемь игр. В beta 5 добавлена [POSTAL Plus](screens/store-postal-ru.png).
-Установка: **4 → W → Enter → Enter**. Игра хранит данные в `/Games/P1`. Прогресс в `GAME.SAV` сохраняется.
+**Beta 6: каталог с GitHub.** Новые игры, значки, фоны и скриншоты больше не требуют новой прошивки.
+Открой магазин клавишей **4** или нажми **R** в списке. Карточки хранятся на microSD в `/DECKSHOP/ART`.
+Без сети доступна последняя успешная загрузка. На старте с Wi-Fi обновляются карточки установленных игр.
+[Как добавить игру в репозиторий](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/LIVE.ru.md).
+
+Для установки [POSTAL Plus](screens/store-postal-ru.png) выбери игру и дважды нажми **Enter**.
+Игра хранит данные в `/Games/P1`. Прогресс в `GAME.SAV` сохраняется.
 Видео прохождения: **7 → POSTAL.MP4** из архива медиа.
 
 Также доступны [Wheelie Challenge](screens/store-wc.png),
