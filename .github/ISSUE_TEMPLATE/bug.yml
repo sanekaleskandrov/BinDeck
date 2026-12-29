@@ -16,7 +16,7 @@ body:
     id: version
     attributes:
       label: Firmware version and game or feature
-      placeholder: "0.2.0-beta.8 / Wi-Fi browser"
+      placeholder: "0.2.0-beta.9 / Wi-Fi browser"
     validations:
       required: true
   - type: textarea

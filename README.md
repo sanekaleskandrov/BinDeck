@@ -2,9 +2,9 @@
 
 **English** · [Русский](README.ru.md)
 
-[DeckDuo 0.2.0-beta.8](DECKDUO.md) · [Interactive menu and gameplay](https://sanekaleskandrov.github.io/screenshots/) · [Media](Media/) · [Windows Remote Play](RemotePlay/)
+[DeckDuo 0.2.0-beta.9](DECKDUO.md) · [Interactive menu and gameplay](https://sanekaleskandrov.github.io/screenshots/) · [Media](Media/) · [Windows Remote Play](RemotePlay/)
 
-[Device compatibility and board porting](https://sanekaleskandrov.github.io/devices/) · [Check beta 8](check_update.py) · [Report a bug](https://github.com/sanekaleskandrov/BinDeck/issues/new?template=bug.yml)
+[Device compatibility and board porting](https://sanekaleskandrov.github.io/devices/) · [Check beta 9](check_update.py) · [Report a bug](https://github.com/sanekaleskandrov/BinDeck/issues/new?template=bug.yml)
 
 An English microSD launcher for **M5Stack Cardputer ADV (K132-Adv)**. Browse
 ESP32-S3 RAM apps with the keyboard, check the selected image, then start

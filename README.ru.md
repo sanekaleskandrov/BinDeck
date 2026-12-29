@@ -2,9 +2,9 @@
 
 [English](README.md) · **Русский**
 
-[DeckDuo 0.2.0-beta.8](DECKDUO.ru.md) · [Интерактивное меню и геймплей](https://sanekaleskandrov.github.io/ru/screenshots/) · [Медиа](Media/README.ru.md) · [Remote Play для Windows](RemotePlay/README.ru.md)
+[DeckDuo 0.2.0-beta.9](DECKDUO.ru.md) · [Интерактивное меню и геймплей](https://sanekaleskandrov.github.io/ru/screenshots/) · [Медиа](Media/README.ru.md) · [Remote Play для Windows](RemotePlay/README.ru.md)
 
-[Устройства и портирование](https://sanekaleskandrov.github.io/ru/devices/) · [Проверка beta 8](check_update.py) · [Сообщить об ошибке](https://github.com/sanekaleskandrov/BinDeck/issues/new?template=bug_ru.yml)
+[Устройства и портирование](https://sanekaleskandrov.github.io/ru/devices/) · [Проверка beta 9](check_update.py) · [Сообщить об ошибке](https://github.com/sanekaleskandrov/BinDeck/issues/new?template=bug_ru.yml)
 
 BinDeck — англоязычный лаунчер для **M5Stack Cardputer ADV (K132-Adv)**.
 Он читает приложения ESP32-S3 с microSD, проверяет выбранный файл и запускает
