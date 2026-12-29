@@ -1,6 +1,6 @@
-# DeckDuo 0.2.0-beta.1 · Cardputer ADV
+# DeckDuo 0.2.0-beta.2 · Cardputer ADV
 
-[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
+[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.2) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
 
 ## Update an existing installation
 
@@ -32,6 +32,12 @@ is built into the firmware.
   Existing saves stay on the card.
 - **6** — [Remote Play for Windows](RemotePlay/). Extract `RemotePlay-Windows.zip`
   on the PC. Requires Python 3.13+ with OpenSSL PSK support.
+- **7** — [Media player](Media/). **M** mutes UI sounds and playback. **−/+** changes volume.
+
+![Media browser](screens/media.png)
+
+Extract `DeckDuo-Cardputer-Media.zip` at the root of the microSD for the launcher,
+intro and seven individual game clips. Use the converter for ordinary H.264 videos.
 
 Build, ESP32-S3 image, desktop menu navigation, store fixtures and PC-to-PC
 stream tests passed. Boot, Wi-Fi, large transfers and RAM handoff still need

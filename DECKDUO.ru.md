@@ -1,6 +1,6 @@
-# DeckDuo 0.2.0-beta.1 · Cardputer ADV
+# DeckDuo 0.2.0-beta.2 · Cardputer ADV
 
-[English](DECKDUO.md) · [Скачать прошивку](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1) · [Попробовать меню](https://sanekaleskandrov.github.io/ru/screenshots/)
+[English](DECKDUO.md) · [Скачать прошивку](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.2) · [Попробовать меню](https://sanekaleskandrov.github.io/ru/screenshots/)
 
 ## Установка обновления
 
@@ -33,6 +33,12 @@
   Существующие сохранения остаются на карте.
 - **6** — [Remote Play для Windows](RemotePlay/README.ru.md). Распакуй
   `RemotePlay-Windows.zip` на ПК. Нужен Python 3.13+ с поддержкой OpenSSL PSK.
+- **7** — [Медиаплеер](Media/README.ru.md). **M** выключает звуки меню и проигрывателя, **−/+** меняют громкость.
+
+![Медиафайлы](screens/media-ru.png)
+
+Распакуй `DeckDuo-Cardputer-Media.zip` в корень microSD. Внутри — лаунчер,
+вступление и семь отдельных роликов по играм. Для обычных H.264 есть конвертер.
 
 Проверены сборка, образ ESP32-S3, навигация на ПК, работа магазина на тестовых
 данных и передача кадров между процессами на ПК. Запуск на плате, Wi-Fi,
