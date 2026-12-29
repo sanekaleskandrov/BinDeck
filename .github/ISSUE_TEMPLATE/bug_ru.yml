@@ -1,0 +1,35 @@
+name: Ошибка DeckDuo
+description: Проблема с запуском, установкой, игрой или устройством.
+title: "[DeckDuo] "
+body:
+  - type: markdown
+    attributes:
+      value: "Сообщение будет публичным. Не прикладывай пароли, токены, данные Wi-Fi и полные копии flash."
+  - type: input
+    id: board
+    attributes:
+      label: Устройство и ревизия
+      placeholder: "Cardputer ADV (K132-Adv) или демо на ПК и название браузера"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Версия прошивки и название игры или функции
+      placeholder: "0.2.0-beta.8 / браузер по Wi-Fi"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Как повторить ошибку
+      description: "Начни с включения. Укажи клавиши, а если важно — способ установки и формат microSD."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Что ожидалось и что произошло
+      description: "Укажи точный текст ошибки, как часто она возникает и что помогает."
+    validations:
+      required: true

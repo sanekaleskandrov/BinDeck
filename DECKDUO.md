@@ -32,9 +32,23 @@ Geometry Dash plays optional music from the card; tracks aren't bundled.
 
 ## Update an existing installation
 
+[Device compatibility and board porting](https://sanekaleskandrov.github.io/devices/) · [Report a bug](https://github.com/sanekaleskandrov/BinDeck/issues/new?template=bug.yml)
+
 `DeckDuo.bin` is an ESP32-S3 application image for the **8 MiB M5Stack Cardputer ADV**.
 It updates an existing DeckDuo installation. Blank devices also need a bootloader
 and partition table. Copying this file onto a card does not install firmware.
+
+Check that the device label says **K132-Adv**. K132 and K132-V11 use different
+keyboard and audio hardware. After step 1 run the [offline Python 3 check](check_update.py):
+
+```sh
+python check_update.py --board K132-Adv DeckDuo.bin backup.bin
+```
+
+Use a fresh full flash backup from this device. The script checks the beta 8
+release hash, reference partition layout, OTA selection and installed app header.
+It relies on the model you enter, does not contact the board and writes nothing.
+Do not proceed on `STOP`. Keep your backup private.
 
 1. Check the SHA-256 against `SHA256SUMS.txt`. Eject the card from Windows,
    exit USB storage mode and make a full flash backup.

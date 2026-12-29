@@ -1,0 +1,35 @@
+name: DeckDuo bug report
+description: Report a launcher, game, installation or hardware problem.
+title: "[DeckDuo] "
+body:
+  - type: markdown
+    attributes:
+      value: "This issue is public. Omit passwords, tokens, Wi-Fi details and full flash backups."
+  - type: input
+    id: board
+    attributes:
+      label: Device and revision
+      placeholder: "Cardputer ADV (K132-Adv), or desktop demo and browser"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Firmware version and game or feature
+      placeholder: "0.2.0-beta.8 / Wi-Fi browser"
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      description: "Start from power-on. Include keys, installation method and microSD format if relevant."
+    validations:
+      required: true
+  - type: textarea
+    id: result
+    attributes:
+      label: Expected and actual result
+      description: "Include the exact error text, how often it happens and any workaround."
+    validations:
+      required: true
