@@ -2,6 +2,8 @@
 
 [English](README.md) · **Русский**
 
+[Прошивка DeckDuo](https://sanekaleskandrov.github.io/ru/) · [Все 28 скриншотов](https://sanekaleskandrov.github.io/ru/screenshots/) · [Remote Play для Windows](RemotePlay/README.ru.md)
+
 BinDeck — англоязычный лаунчер для **M5Stack Cardputer ADV (K132-Adv)**.
 Он читает приложения ESP32-S3 с microSD, проверяет выбранный файл и запускает
 его в оперативной памяти. Для запуска не нужны Wi-Fi, компьютер или аккаунт.

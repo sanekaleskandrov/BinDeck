@@ -2,6 +2,8 @@
 
 **English** · [Русский](README.ru.md)
 
+[DeckDuo firmware](https://sanekaleskandrov.github.io/) · [All 28 screenshots](https://sanekaleskandrov.github.io/screenshots/) · [Windows Remote Play](RemotePlay/)
+
 An English microSD launcher for **M5Stack Cardputer ADV (K132-Adv)**. Browse
 ESP32-S3 RAM apps with the keyboard, check the selected image, then start
 it in SRAM. No Wi-Fi, desktop service, or messaging accounts required.
@@ -16,9 +18,13 @@ using sample filenames. [Verification](screens/verify.png) ·
 
 ## DeckDuo · First run
 
-[Language](screens/language.png) · [Time zone](screens/clock.png) ·
-[Manual clock](screens/manual.png) · [Wi-Fi](screens/wifi.png) ·
-[Russian home screen](screens/home-ru.png)
+| Language | Time zone |
+|---|---|
+| ![First-run language selection](screens/language.png) | ![Network clock](screens/clock.png) |
+| **Manual clock** | **Wi-Fi** |
+| ![Manual time](screens/manual.png) | ![Network choices](screens/wifi.png) |
+
+These screenshots are desktop renders. [Russian home screen](screens/home-ru.png)
 
 In the DeckDuo development build, choose English or Russian, time and Wi-Fi.
 Use **W/S** to select a row, **A/D** to edit, **Enter** to continue and
@@ -29,7 +35,9 @@ Signal Grid and VC3D follow the language at launch. GD is partially localised.
 
 ## DeckDuo · Remote Play
 
-![Remote Play setup on the PC renderer](screens/remote.png)
+| Remote Play tab | Windows pairing |
+|---|---|
+| ![PC tab selected](screens/remote-home.png) | ![Remote Play setup on the PC renderer](screens/remote.png) |
 
 Press **6** to stream a Windows game over your home network. Start the
 [Windows host](RemotePlay/), enter the temporary code on the Cardputer,
