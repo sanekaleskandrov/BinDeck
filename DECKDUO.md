@@ -1,10 +1,10 @@
-# DeckDuo 0.2.0-beta.3 · Cardputer ADV
+# DeckDuo 0.2.0-beta.4 · Cardputer ADV
 
-[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.3) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
+[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.4) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
 
 The store now has seven games. New: [Wheelie Challenge](screens/store-wc.png),
 [FR Legends](screens/store-frl.png) and [Geometry Dash](screens/store-gd.png).
-The latter two require beta 3 to place their data in `/Firmware` and `/GDADV`.
+Beta 4 installs `WC169.PAK` and `FRL217.PAK` in `/Firmware` and GD data in `/GDADV`.
 Geometry Dash plays optional music from the card; tracks aren't bundled.
 
 ## Update an existing installation

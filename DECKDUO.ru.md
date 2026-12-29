@@ -1,10 +1,10 @@
-# DeckDuo 0.2.0-beta.3 · Cardputer ADV
+# DeckDuo 0.2.0-beta.4 · Cardputer ADV
 
-[English](DECKDUO.md) · [Скачать прошивку](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.3) · [Попробовать меню](https://sanekaleskandrov.github.io/ru/screenshots/)
+[English](DECKDUO.md) · [Скачать прошивку](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.4) · [Попробовать меню](https://sanekaleskandrov.github.io/ru/screenshots/)
 
 В магазине семь игр. Новые карточки: [Wheelie Challenge](screens/store-wc.png),
 [FR Legends](screens/store-frl.png) и [Geometry Dash](screens/store-gd.png).
-Для двух последних нужна beta 3: она устанавливает ресурсы в `/Firmware` и `/GDADV`.
+В beta 4 магазин кладёт `WC169.PAK` и `FRL217.PAK` в `/Firmware`, а данные GD в `/GDADV`.
 Треки Geometry Dash берутся с карты, в загрузку они не входят.
 
 ## Установка обновления
