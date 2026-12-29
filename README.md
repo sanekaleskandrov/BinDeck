@@ -1,5 +1,7 @@
 # BinDeck · Cardputer ADV
 
+**English** · [Русский](README.ru.md)
+
 An English microSD launcher for **M5Stack Cardputer ADV (K132-Adv)**. Browse
 ESP32-S3 RAM apps with the keyboard, check the selected image, then start
 it in SRAM. No Wi-Fi, desktop service, or messaging accounts required.
