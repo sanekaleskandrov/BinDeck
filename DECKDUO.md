@@ -1,10 +1,14 @@
-# DeckDuo 0.2.0-beta.4 · Cardputer ADV
+# DeckDuo 0.2.0-beta.5 · Cardputer ADV
 
-[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.4) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
+[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.5) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
 
-The store now has seven games. New: [Wheelie Challenge](screens/store-wc.png),
+The store now has eight games. Beta 5 adds [POSTAL Plus](screens/store-postal.png).
+Press **4 → W → Enter → Enter** to install. Data goes in `/Games/P1`. Existing `GAME.SAV`
+progress is preserved. Watch **7 → POSTAL.MP4** from the media archive.
+
+Also available: [Wheelie Challenge](screens/store-wc.png),
 [FR Legends](screens/store-frl.png) and [Geometry Dash](screens/store-gd.png).
-Beta 4 installs `WC169.PAK` and `FRL217.PAK` in `/Firmware` and GD data in `/GDADV`.
+DeckDuo installs `WC169.PAK` and `FRL217.PAK` in `/Firmware` and GD data in `/GDADV`.
 Geometry Dash plays optional music from the card; tracks aren't bundled.
 
 ## Update an existing installation
@@ -42,7 +46,7 @@ is built into the firmware.
 ![Media browser](screens/media.png)
 
 Extract `DeckDuo-Cardputer-Media.zip` at the root of the microSD for the launcher,
-intro and seven individual game clips. Use the converter for ordinary H.264 videos.
+intro and eight individual game clips. Use the converter for ordinary H.264 videos.
 
 Build, ESP32-S3 image, desktop menu navigation, store fixtures and PC-to-PC
 stream tests passed. Boot, Wi-Fi, large transfers and RAM handoff still need

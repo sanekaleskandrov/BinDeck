@@ -28,5 +28,5 @@ python convert_video.py "Моё видео.mp4" CLIP.MP4
 
 Если FFmpeg не установлен, сначала выполни `python -m pip install imageio-ffmpeg`.
 Скопируй `CLIP.MP4` в `/MEDIA`. Профиль: 240 × 134, 10 кадров/с, моно 22,05 кГц.
-Для пробы есть [набор из девяти MP4](https://github.com/sanekaleskandrov/BinDeck/releases/download/v0.2.0-beta.2/DeckDuo-Cardputer-Media.zip).
+Для пробы есть [набор из десяти MP4](https://github.com/sanekaleskandrov/BinDeck/releases/download/v0.2.0-beta.5/DeckDuo-Cardputer-Media.zip).
 Декодирование проверено на ПК. Скорость и звук на самой плате ещё не проверены.

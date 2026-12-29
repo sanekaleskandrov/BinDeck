@@ -26,7 +26,7 @@ python convert_video.py "My video.mp4" CLIP.MP4
 ```
 
 Copy `CLIP.MP4` to `/MEDIA`. Output: 240 × 134, 10 fps, 22.05 kHz mono.
-[Download nine ready-to-play clips](https://github.com/sanekaleskandrov/BinDeck/releases/download/v0.2.0-beta.2/DeckDuo-Cardputer-Media.zip).
+[Download ten ready-to-play clips](https://github.com/sanekaleskandrov/BinDeck/releases/download/v0.2.0-beta.5/DeckDuo-Cardputer-Media.zip).
 Decoding tested on desktop; device frame rate and speaker output pending.
 
 Decoders: [minimp3](https://github.com/lieff/minimp3) (CC0),

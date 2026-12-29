@@ -1,10 +1,14 @@
-# DeckDuo 0.2.0-beta.4 · Cardputer ADV
+# DeckDuo 0.2.0-beta.5 · Cardputer ADV
 
-[English](DECKDUO.md) · [Скачать прошивку](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.4) · [Попробовать меню](https://sanekaleskandrov.github.io/ru/screenshots/)
+[English](DECKDUO.md) · [Скачать прошивку](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.5) · [Попробовать меню](https://sanekaleskandrov.github.io/ru/screenshots/)
 
-В магазине семь игр. Новые карточки: [Wheelie Challenge](screens/store-wc.png),
+В магазине восемь игр. В beta 5 добавлена [POSTAL Plus](screens/store-postal-ru.png).
+Установка: **4 → W → Enter → Enter**. Игра хранит данные в `/Games/P1`. Прогресс в `GAME.SAV` сохраняется.
+Видео прохождения: **7 → POSTAL.MP4** из архива медиа.
+
+Также доступны [Wheelie Challenge](screens/store-wc.png),
 [FR Legends](screens/store-frl.png) и [Geometry Dash](screens/store-gd.png).
-В beta 4 магазин кладёт `WC169.PAK` и `FRL217.PAK` в `/Firmware`, а данные GD в `/GDADV`.
+Магазин кладёт `WC169.PAK` и `FRL217.PAK` в `/Firmware`, а данные GD в `/GDADV`.
 Треки Geometry Dash берутся с карты, в загрузку они не входят.
 
 ## Установка обновления
@@ -43,7 +47,7 @@
 ![Медиафайлы](screens/media-ru.png)
 
 Распакуй `DeckDuo-Cardputer-Media.zip` в корень microSD. Внутри — лаунчер,
-вступление и семь отдельных роликов по играм. Для обычных H.264 есть конвертер.
+вступление и восемь отдельных роликов по играм. Для обычных H.264 есть конвертер.
 
 Проверены сборка, образ ESP32-S3, навигация на ПК, работа магазина на тестовых
 данных и передача кадров между процессами на ПК. Запуск на плате, Wi-Fi,
