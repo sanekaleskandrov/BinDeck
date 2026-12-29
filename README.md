@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
-[DeckDuo 0.2.0-beta.6](DECKDUO.md) · [Interactive menu and gameplay](https://sanekaleskandrov.github.io/screenshots/) · [Media](Media/) · [Windows Remote Play](RemotePlay/)
+[DeckDuo 0.2.0-beta.8](DECKDUO.md) · [Interactive menu and gameplay](https://sanekaleskandrov.github.io/screenshots/) · [Media](Media/) · [Windows Remote Play](RemotePlay/)
 
 An English microSD launcher for **M5Stack Cardputer ADV (K132-Adv)**. Browse
 ESP32-S3 RAM apps with the keyboard, check the selected image, then start

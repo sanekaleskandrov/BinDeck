@@ -1,8 +1,23 @@
-# DeckDuo 0.2.0-beta.6 · Cardputer ADV
+# DeckDuo 0.2.0-beta.8 · Cardputer ADV
 
-[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.6) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
+[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.8) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
 
-**Beta 6: live store.** New games, icons, backgrounds and screenshots no longer need a firmware build.
+**Beta 8: Wi-Fi browser.** Connect with **3**, press **8**, type an address
+like `example.org` or a DuckDuckGo Lite query, then press **Enter**.
+No PC required. The media folder stays white even when another tab is selected.
+
+![Browser address bar](screens/web-en.png)
+
+- **Shift+Tab** switches EN/Russian input; **Tab** clears the address bar.
+- **W/S** scroll, **Q/E** page, **A/D** select links, **Enter** opens.
+- **Space** starts a new address or search, **L** edits the URL, **R** reloads.
+- **Backspace** deletes, cancels a transfer or goes back. Up to five previous
+  URLs stay in RAM until you exit with **Esc** (top left key).
+
+Reads UTF-8 HTML and text over HTTP or HTTPS (default). `+` next to the line
+count means only part of the page loaded. No JavaScript, images, video, forms or sign-ins.
+
+**Live store.** New games, icons, backgrounds and screenshots no longer need a firmware build.
 Press **4** or refresh the store with **R**. Artwork is cached in `/DECKSHOP/ART` on microSD.
 The last downloaded catalogue is available offline. Online startup refreshes installed game cards.
 [Add a game to the repository](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/LIVE.md).
