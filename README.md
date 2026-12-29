@@ -16,12 +16,19 @@ using sample filenames. [Verification](screens/verify.png) ·
 
 ## DeckDuo · Game Store preview
 
-| Start menu | GitHub catalogue |
+| Start menu | Library with game icons |
 |---|---|
-| ![DeckDuo home screen](screens/deckduo.png) | ![RAM game catalogue](screens/store.png) |
+| ![DeckDuo home screen](screens/deckduo.png) | ![DeckDuo library](screens/deck-library.png) |
+| **GitHub catalogue** | **Installing Signal Grid** |
+| ![RAM game catalogue](screens/store.png) | ![Signal Grid details](screens/install.png) |
+| **GTA San Andreas** | **Buckshot Roulette** |
+| ![SA2 data required](screens/san-andreas.png) | ![BRM data detected](screens/roulette.png) |
 
-These desktop captures show the separate DeckDuo development build. Press
+These desktop captures show the separate DeckDuo development build with sample
+card contents. Use **A/D** and **Enter** to navigate the home screen. Press
 **3** for Wi-Fi and **4** for the [Game Store](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
+On a game's page use **A/D** to browse the screenshots, **Space** for
+[full screen](screens/gallery.png) and **Backspace** to return.
 **GET** installs a RAM app on microSD, **ON SD** marks an existing file,
 and **DATA** means local game files are missing or incompatible. BinDeck
 opens the installed apps. The standalone **BD-EN.bin** below is the offline library.

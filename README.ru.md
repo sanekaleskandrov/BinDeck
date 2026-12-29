@@ -17,12 +17,19 @@ BinDeck — англоязычный лаунчер для **M5Stack Cardputer A
 
 ## DeckDuo · Магазин игр
 
-| Главное меню | Каталог с GitHub |
+| Главное меню | Библиотека с логотипами |
 |---|---|
-| ![Меню DeckDuo](screens/deckduo.png) | ![Список игр](screens/store.png) |
+| ![Меню DeckDuo](screens/deckduo.png) | ![Библиотека DeckDuo](screens/deck-library.png) |
+| **Каталог с GitHub** | **Установка Signal Grid** |
+| ![Список игр](screens/store.png) | ![Карточка Signal Grid](screens/install.png) |
+| **GTA San Andreas** | **Buckshot Roulette** |
+| ![Требуются данные SA2](screens/san-andreas.png) | ![Данные BRM найдены](screens/roulette.png) |
 
-Это кадры отдельной тестовой сборки DeckDuo на ПК. Нажми **3**, чтобы настроить
-Wi-Fi, и **4**, чтобы открыть [магазин игр](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
+Это кадры отдельной тестовой сборки DeckDuo на ПК с примером содержимого карты.
+В главном меню **A/D** переключают раздел, **Enter** открывает его.
+Нажми **3**, чтобы настроить Wi-Fi, и **4**, чтобы открыть [магазин игр](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
+В карточке игры **A/D** листают кадры, **Пробел** увеличивает выбранный кадр
+[на весь экран](screens/gallery.png), **Backspace** возвращает назад.
 **GET** — доступна установка на microSD, **ON SD** — файл уже есть, **DATA** —
 не хватает данных игры или они от другой версии. Установленные приложения
 открываются в BinDeck. Отдельный **BD-EN.bin** ниже — офлайн-библиотека.
