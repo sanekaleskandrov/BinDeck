@@ -15,6 +15,18 @@ BinDeck — англоязычный лаунчер для **M5Stack Cardputer A
 [Проверка образа](screens/verify.png) · [Пустая карта](screens/empty.png) ·
 [Ошибка целостности](screens/error.png)
 
+## DeckDuo · Магазин игр
+
+| Главное меню | Каталог с GitHub |
+|---|---|
+| ![Меню DeckDuo](screens/deckduo.png) | ![Список игр](screens/store.png) |
+
+Это кадры отдельной тестовой сборки DeckDuo на ПК. Нажми **3**, чтобы настроить
+Wi-Fi, и **4**, чтобы открыть [магазин игр](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
+**GET** — доступна установка на microSD, **ON SD** — файл уже есть, **DATA** —
+не хватает данных игры или они от другой версии. Установленные приложения
+открываются в BinDeck. Отдельный **BD-EN.bin** ниже — офлайн-библиотека.
+
 ## Как запустить
 
 1. Скачай [BD-EN.bin](Firmware/BD-EN.bin) и, если хочешь проверить запуск,

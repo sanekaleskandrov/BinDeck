@@ -14,6 +14,18 @@ These are desktop renders of the actual 240×135 scanline UI at 3× scale,
 using sample filenames. [Verification](screens/verify.png) ·
 [Empty card](screens/empty.png) · [Integrity failure](screens/error.png)
 
+## DeckDuo · Game Store preview
+
+| Start menu | GitHub catalogue |
+|---|---|
+| ![DeckDuo home screen](screens/deckduo.png) | ![RAM game catalogue](screens/store.png) |
+
+These desktop captures show the separate DeckDuo development build. Press
+**3** for Wi-Fi and **4** for the [Game Store](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
+**GET** installs a RAM app on microSD, **ON SD** marks an existing file,
+and **DATA** means local game files are missing or incompatible. BinDeck
+opens the installed apps. The standalone **BD-EN.bin** below is the offline library.
+
 ## Try the English build
 
 1. Download [BD-EN.bin](Firmware/BD-EN.bin) and optionally [HELLO.bin](Firmware/HELLO.bin).
