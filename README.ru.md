@@ -23,15 +23,21 @@ BinDeck — англоязычный лаунчер для **M5Stack Cardputer A
 | **Каталог с GitHub** | **Установка Signal Grid** |
 | ![Список игр](screens/store.png) | ![Карточка Signal Grid](screens/install.png) |
 | **GTA San Andreas** | **Buckshot Roulette** |
-| ![Требуются данные SA2](screens/san-andreas.png) | ![Данные BRM найдены](screens/roulette.png) |
+| ![Установка SA-STATE](screens/san-andreas.png) | ![Установка BRM](screens/roulette.png) |
+| **Загрузка и проверка** | **Готово к запуску** |
+| ![Загрузка файлов](screens/downloading.png) | ![Установка завершена](screens/installed.png) |
 
 Это кадры отдельной тестовой сборки DeckDuo на ПК с примером содержимого карты.
 В главном меню **A/D** переключают раздел, **Enter** открывает его.
 Нажми **3**, чтобы настроить Wi-Fi, и **4**, чтобы открыть [магазин игр](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
 В карточке игры **A/D** листают кадры, **Пробел** увеличивает выбранный кадр
 [на весь экран](screens/gallery.png), **Backspace** возвращает назад.
-**GET** — доступна установка на microSD, **ON SD** — файл уже есть, **DATA** —
-не хватает данных игры или они от другой версии. Установленные приложения
+**GET** — установка на microSD, **ON SD** — файл уже есть, **Local** —
+локальная версия защищена от замены. При запуске и обновлении каталога
+DeckDuo автоматически обновляет распознанные официальные сборки. Игры
+из форков появляются с пометкой **Community**. Для установки данных SA-STATE
+и BRM запусти [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store)
+на ПК со своими архивами. Установленные приложения
 открываются в BinDeck. Отдельный **BD-EN.bin** ниже — офлайн-библиотека.
 
 ## Как запустить

@@ -22,7 +22,9 @@ using sample filenames. [Verification](screens/verify.png) ·
 | **GitHub catalogue** | **Installing Signal Grid** |
 | ![RAM game catalogue](screens/store.png) | ![Signal Grid details](screens/install.png) |
 | **GTA San Andreas** | **Buckshot Roulette** |
-| ![SA2 data required](screens/san-andreas.png) | ![BRM data detected](screens/roulette.png) |
+| ![SA-STATE installation](screens/san-andreas.png) | ![BRM installation](screens/roulette.png) |
+| **Downloading and verifying** | **Ready to launch** |
+| ![Data progress](screens/downloading.png) | ![Install complete](screens/installed.png) |
 
 These desktop captures show the separate DeckDuo development build with sample
 card contents. Use **A/D** and **Enter** to navigate the home screen. Press
@@ -30,7 +32,10 @@ card contents. Use **A/D** and **Enter** to navigate the home screen. Press
 On a game's page use **A/D** to browse the screenshots, **Space** for
 [full screen](screens/gallery.png) and **Backspace** to return.
 **GET** installs a RAM app on microSD, **ON SD** marks an existing file,
-and **DATA** means local game files are missing or incompatible. BinDeck
+and **Local** protects an unrecognised or newer image. Recognised official games
+update automatically at startup and on refresh. Forks are marked **Community**.
+[DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store)
+provides SA-STATE and BRM files over LAN from your own ZIPs. BinDeck
 opens the installed apps. The standalone **BD-EN.bin** below is the offline library.
 
 ## Try the English build
