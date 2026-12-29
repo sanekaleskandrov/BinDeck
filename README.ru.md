@@ -15,28 +15,56 @@ BinDeck — англоязычный лаунчер для **M5Stack Cardputer A
 [Проверка образа](screens/verify.png) · [Пустая карта](screens/empty.png) ·
 [Ошибка целостности](screens/error.png)
 
+## DeckDuo · Первая настройка
+
+| Язык меню и игр | Часы и часовой пояс |
+|---|---|
+| ![Выбор языка](screens/language.png) | ![Синхронизация по Wi-Fi](screens/clock.png) |
+| **Ручная настройка** | **Подключение** |
+| ![Настройка часов](screens/manual.png) | ![Выбор сети](screens/wifi.png) |
+
+Кадры тестовой сборки на ПК. При первом запуске выбери язык, время и сеть.
+**W/S** выбирают строку, **A/D** меняют значение, **Enter** подтверждает,
+**Backspace** возвращает назад. **Пробел + A/D** меняет смещение UTC на 15 минут.
+Можно пропустить Wi-Fi и выставить часы вручную. После отключения питания
+ручные часы начинают отсчёт с заданного значения. Чтобы повторить настройку,
+нажми **5** в главном меню. Язык автоматически подхватывают новые сборки
+SA-STATE, BRM-RAM, Signal Grid и VC3D. Встроенный GD переведён частично.
+
+## DeckDuo · Remote Play
+
+| Игры с ПК | Код подключения |
+|---|---|
+| ![Вкладка Remote Play](screens/remote-home.png) | ![Ввод кода](screens/remote-ru.png) |
+
+Нажми **6** для трансляции игры с Windows. Запусти [приложение на ПК](RemotePlay/README.ru.md),
+введи одноразовый код на Cardputer и нажми **F8** в окне игры.
+**G0** или **F12** завершает сеанс. На снимках — тестовая сборка DeckDuo на ПК.
+
 ## DeckDuo · Магазин игр
 
 | Главное меню | Библиотека с логотипами |
 |---|---|
-| ![Меню DeckDuo](screens/deckduo.png) | ![Библиотека DeckDuo](screens/deck-library.png) |
+| ![Меню DeckDuo](screens/home-ru.png) | ![Библиотека DeckDuo](screens/deck-library.png) |
 | **Каталог с GitHub** | **Установка Signal Grid** |
-| ![Список игр](screens/store.png) | ![Карточка Signal Grid](screens/install.png) |
+| ![Список игр](screens/store-ru.png) | ![Карточка Signal Grid](screens/install.png) |
 | **GTA San Andreas** | **Buckshot Roulette** |
-| ![Установка SA-STATE](screens/san-andreas.png) | ![Установка BRM](screens/roulette.png) |
+| ![Установка SA-STATE](screens/sa-ru.png) | ![Установка BRM](screens/roulette.png) |
+| **GTA Vice City** | **Привязка DeckData** |
+| [![Установка VC3D](screens/vice.png)](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV/blob/main/README.ru.md) | ![Пример кода](screens/pair.png) |
 | **Загрузка и проверка** | **Готово к запуску** |
 | ![Загрузка файлов](screens/downloading.png) | ![Установка завершена](screens/installed.png) |
 
 Это кадры отдельной тестовой сборки DeckDuo на ПК с примером содержимого карты.
 В главном меню **A/D** переключают раздел, **Enter** открывает его.
-Нажми **3**, чтобы настроить Wi-Fi, и **4**, чтобы открыть [магазин игр](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
+Нажми **3**, чтобы настроить Wi-Fi, и **4**, чтобы открыть [магазин игр](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md).
 В карточке игры **A/D** листают кадры, **Пробел** увеличивает выбранный кадр
 [на весь экран](screens/gallery.png), **Backspace** возвращает назад.
 **GET** — установка на microSD, **ON SD** — файл уже есть, **Local** —
 локальная версия защищена от замены. При запуске и обновлении каталога
 DeckDuo автоматически обновляет распознанные официальные сборки. Игры
-из форков появляются с пометкой **Community**. Для установки данных SA-STATE
-и BRM запусти [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store)
+из форков появляются с пометкой **Community**. Для установки данных SA-STATE,
+VC3D и BRM запусти [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md)
 на ПК со своими архивами. Установленные приложения
 открываются в BinDeck. Отдельный **BD-EN.bin** ниже — офлайн-библиотека.
 

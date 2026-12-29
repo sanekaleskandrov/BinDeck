@@ -14,6 +14,28 @@ These are desktop renders of the actual 240×135 scanline UI at 3× scale,
 using sample filenames. [Verification](screens/verify.png) ·
 [Empty card](screens/empty.png) · [Integrity failure](screens/error.png)
 
+## DeckDuo · First run
+
+[Language](screens/language.png) · [Time zone](screens/clock.png) ·
+[Manual clock](screens/manual.png) · [Wi-Fi](screens/wifi.png) ·
+[Russian home screen](screens/home-ru.png)
+
+In the DeckDuo development build, choose English or Russian, time and Wi-Fi.
+Use **W/S** to select a row, **A/D** to edit, **Enter** to continue and
+**Backspace** to return. **Space + A/D** changes the UTC offset by 15 minutes.
+You can skip Wi-Fi. Manual time restarts at the saved value after a power loss.
+Press **5** on the home screen to reopen setup. Updated SA-STATE, BRM-RAM,
+Signal Grid and VC3D follow the language at launch. GD is partially localised.
+
+## DeckDuo · Remote Play
+
+![Remote Play setup on the PC renderer](screens/remote.png)
+
+Press **6** to stream a Windows game over your home network. Start the
+[Windows host](RemotePlay/), enter the temporary code on the Cardputer,
+then press **F8** in the game. Use **G0** or **F12** to disconnect.
+The host requires the DeckDuo development firmware.
+
 ## DeckDuo · Game Store preview
 
 | Start menu | Library with game icons |
@@ -23,6 +45,8 @@ using sample filenames. [Verification](screens/verify.png) ·
 | ![RAM game catalogue](screens/store.png) | ![Signal Grid details](screens/install.png) |
 | **GTA San Andreas** | **Buckshot Roulette** |
 | ![SA-STATE installation](screens/san-andreas.png) | ![BRM installation](screens/roulette.png) |
+| **GTA Vice City** | **Pairing with DeckData** |
+| [![VC3D installation](screens/vice.png)](https://github.com/sanekaleskandrov/Vice-City-Cardputer-ADV) | ![Pairing example](screens/pair.png) |
 | **Downloading and verifying** | **Ready to launch** |
 | ![Data progress](screens/downloading.png) | ![Install complete](screens/installed.png) |
 
@@ -35,7 +59,7 @@ On a game's page use **A/D** to browse the screenshots, **Space** for
 and **Local** protects an unrecognised or newer image. Recognised official games
 update automatically at startup and on refresh. Forks are marked **Community**.
 [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store)
-provides SA-STATE and BRM files over LAN from your own ZIPs. BinDeck
+provides SA-STATE, VC3D and BRM files over LAN from your own ZIPs. BinDeck
 opens the installed apps. The standalone **BD-EN.bin** below is the offline library.
 
 ## Try the English build
