@@ -2,15 +2,15 @@
 
 **English** · [Русский](README.ru.md)
 
-[DeckDuo firmware](https://sanekaleskandrov.github.io/) · [All 28 screenshots](https://sanekaleskandrov.github.io/screenshots/) · [Windows Remote Play](RemotePlay/)
+[DeckDuo 0.2.0-beta.1](DECKDUO.md) · [Interactive menu and screenshots](https://sanekaleskandrov.github.io/screenshots/) · [Windows Remote Play](RemotePlay/)
 
 An English microSD launcher for **M5Stack Cardputer ADV (K132-Adv)**. Browse
 ESP32-S3 RAM apps with the keyboard, check the selected image, then start
 it in SRAM. No Wi-Fi, desktop service, or messaging accounts required.
 
-| Library | Launch confirmation |
+| GTA San Andreas | GTA Vice City |
 |---|---|
-| ![DeckDuo game library](screens/deck-library.png) | ![Launch dialog](screens/deck-launch.png) |
+| ![Home screen](screens/deckduo.png) | ![Selecting Vice City](screens/home-vc.png) |
 
 Desktop renders of the **DeckDuo development build**, enlarged 3×.
 [Verification](screens/deck-verify.png) · [Empty card](screens/deck-empty.png) ·
@@ -32,7 +32,7 @@ Use **W/S** to select a row, **A/D** to edit, **Enter** to continue and
 **Backspace** to return. **Space + A/D** changes the UTC offset by 15 minutes.
 You can skip Wi-Fi. Manual time restarts at the saved value after a power loss.
 Press **5** on the home screen to reopen setup. Updated SA-STATE, BRM-RAM,
-Signal Grid and VC3D follow the language at launch. GD is partially localised.
+Signal Grid and VC3D follow the language at launch. GD runs as a separate RAM game.
 
 ## DeckDuo · Remote Play
 
@@ -47,9 +47,9 @@ The host requires the DeckDuo development firmware.
 
 ## DeckDuo · Game Store preview
 
-| Start menu | Library with game icons |
+| FR Legends | Buckshot Roulette |
 |---|---|
-| ![DeckDuo home screen](screens/deckduo.png) | ![DeckDuo library](screens/deck-library.png) |
+| ![FR Legends](screens/home-frl.png) | ![Buckshot Roulette](screens/home-brm.png) |
 | **GitHub catalogue** | **Installing Signal Grid** |
 | ![RAM game catalogue](screens/store.png) | ![Signal Grid details](screens/install.png) |
 | **GTA San Andreas** | **Buckshot Roulette** |
@@ -60,25 +60,24 @@ The host requires the DeckDuo development firmware.
 | ![Data progress](screens/downloading.png) | ![Install complete](screens/installed.png) |
 
 These desktop captures show the separate DeckDuo development build with sample
-card contents. Use **A/D** and **Enter** to navigate the home screen. Press
+card contents. Use **A/D** to switch sections, **W/S** to scroll games and **Enter** to launch. Press
 **3** for Wi-Fi and **4** for the [Game Store](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
 On a game's page use **A/D** to browse the screenshots, **Space** for
 [full screen](screens/gallery.png) and **Backspace** to return.
 **GET** installs a RAM app on microSD, **ON SD** marks an existing file,
 and **Local** protects an unrecognised or newer image. Recognised official games
 update automatically at startup and on refresh. Forks are marked **Community**.
-In the catalogue **A** selects GitHub only (default). Signal Grid is complete.
-SA-STATE, VC3D and BRM use your data on microSD or a
-[GitHub mirror](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/GITHUB.md).
+In the catalogue **A** selects GitHub only (default). Missing files are resolved
+through the [GitHub source list](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/GITHUB.md).
 **D** enables [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store) for PC transfers. BinDeck
-opens the installed apps. The standalone **BD-EN.bin** below is the offline library.
+opens installed apps directly from home. The standalone **BD-EN.bin** below is the offline library.
 
 ## Try the English build
 
 1. Download [BD-EN.bin](Firmware/BD-EN.bin) and optionally [HELLO.bin](Firmware/HELLO.bin).
    Copy them into `/Firmware` on a FAT32 SDHC/SDXC card. Keep the filenames.
-2. Eject the card cleanly. In an existing DeckDuo installation press **1**,
-   select **BD-EN.bin** in the old BinDeck menu and press **Enter** twice.
+2. Eject the card cleanly. In a compatible legacy RAM launcher select
+   **BD-EN.bin** and press **Enter** twice. DeckDuo 0.2 can launch HELLO directly.
    The same image can be started from the ESP32-S3 ROM downloader with
    `python -m esptool --chip esp32s3 --port PORT --no-stub load-ram Firmware/BD-EN.bin`.
 3. Use **W/S** to move, **A/D** to jump four entries, **Enter** to inspect,

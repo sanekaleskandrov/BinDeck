@@ -2,15 +2,15 @@
 
 [English](README.md) · **Русский**
 
-[Прошивка DeckDuo](https://sanekaleskandrov.github.io/ru/) · [Все 28 скриншотов](https://sanekaleskandrov.github.io/ru/screenshots/) · [Remote Play для Windows](RemotePlay/README.ru.md)
+[DeckDuo 0.2.0-beta.1](DECKDUO.ru.md) · [Интерактивное меню и скриншоты](https://sanekaleskandrov.github.io/ru/screenshots/) · [Remote Play для Windows](RemotePlay/README.ru.md)
 
 BinDeck — англоязычный лаунчер для **M5Stack Cardputer ADV (K132-Adv)**.
 Он читает приложения ESP32-S3 с microSD, проверяет выбранный файл и запускает
 его в оперативной памяти. Для запуска не нужны Wi-Fi, компьютер или аккаунт.
 
-| Библиотека | Подтверждение запуска |
+| GTA San Andreas | GTA Vice City |
 |---|---|
-| ![Игры в DeckDuo](screens/deck-library.png) | ![Запуск выбранной игры](screens/deck-launch.png) |
+| ![Игры в DeckDuo](screens/home-ru.png) | ![Выбор Vice City](screens/ru-home-vc.png) |
 
 Кадры **тестовой сборки DeckDuo** получены на ПК и увеличены втрое.
 [Проверка образа](screens/deck-verify.png) · [Пустая карта](screens/deck-empty.png) ·
@@ -31,7 +31,7 @@ BinDeck — англоязычный лаунчер для **M5Stack Cardputer A
 Можно пропустить Wi-Fi и выставить часы вручную. После отключения питания
 ручные часы начинают отсчёт с заданного значения. Чтобы повторить настройку,
 нажми **5** в главном меню. Язык автоматически подхватывают новые сборки
-SA-STATE, BRM-RAM, Signal Grid и VC3D. Встроенный GD переведён частично.
+SA-STATE, BRM-RAM, Signal Grid и VC3D. GD запускается как отдельная RAM-игра.
 
 ## DeckDuo · Remote Play
 
@@ -45,9 +45,9 @@ SA-STATE, BRM-RAM, Signal Grid и VC3D. Встроенный GD переведё
 
 ## DeckDuo · Магазин игр
 
-| Главное меню | Библиотека с логотипами |
+| FR Legends | Buckshot Roulette |
 |---|---|
-| ![Меню DeckDuo](screens/home-ru.png) | ![Библиотека DeckDuo](screens/deck-library.png) |
+| ![FR Legends](screens/ru-home-frl.png) | ![Buckshot Roulette](screens/ru-home-brm.png) |
 | **Каталог с GitHub** | **Установка Signal Grid** |
 | ![Список игр](screens/store-ru.png) | ![Карточка Signal Grid](screens/install.png) |
 | **GTA San Andreas** | **Buckshot Roulette** |
@@ -58,7 +58,7 @@ SA-STATE, BRM-RAM, Signal Grid и VC3D. Встроенный GD переведё
 | ![Загрузка файлов](screens/downloading.png) | ![Установка завершена](screens/installed.png) |
 
 Это кадры отдельной тестовой сборки DeckDuo на ПК с примером содержимого карты.
-В главном меню **A/D** переключают раздел, **Enter** открывает его.
+В главном меню **A/D** переключают раздел, **W/S** листают игры, **Enter** запускает игру.
 Нажми **3**, чтобы настроить Wi-Fi, и **4**, чтобы открыть [магазин игр](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md).
 В карточке игры **A/D** листают кадры, **Пробел** увеличивает выбранный кадр
 [на весь экран](screens/gallery.png), **Backspace** возвращает назад.
@@ -66,18 +66,17 @@ SA-STATE, BRM-RAM, Signal Grid и VC3D. Встроенный GD переведё
 локальная версия защищена от замены. При запуске и обновлении каталога
 DeckDuo автоматически обновляет распознанные официальные сборки. Игры
 из форков появляются с пометкой **Community**. В списке **A** выбирает GitHub
-(по умолчанию). Signal Grid скачивается полностью. Для SA-STATE, VC3D и BRM
-нужны свои данные на карте или в [репозитории GitHub](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/GITHUB.ru.md).
+(по умолчанию). Недостающие файлы магазин ищет через [список источников GitHub](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/GITHUB.ru.md).
 **D** разрешает передачу через [DeckData](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md) с ПК. Установленные приложения
-открываются в BinDeck. Отдельный **BD-EN.bin** ниже — офлайн-библиотека.
+открываются прямо из главного меню. Отдельный **BD-EN.bin** ниже — офлайн-библиотека.
 
 ## Как запустить
 
 1. Скачай [BD-EN.bin](Firmware/BD-EN.bin) и, если хочешь проверить запуск,
    [HELLO.bin](Firmware/HELLO.bin). Скопируй их в `/Firmware` на карту SDHC
    или SDXC с FAT32. Оставь исходные имена файлов.
-2. Безопасно извлеки карту. Если уже установлен DeckDuo, нажми **1**, выбери
-   **BD-EN.bin** в старом меню BinDeck и дважды нажми **Enter**.
+2. Безопасно извлеки карту. В старом совместимом RAM-лаунчере выбери
+   **BD-EN.bin** и дважды нажми **Enter**. В DeckDuo 0.2 можно сразу запустить HELLO.
    Через встроенный загрузчик ESP32-S3 тот же файл можно запустить командой
    `python -m esptool --chip esp32s3 --port PORT --no-stub load-ram Firmware/BD-EN.bin`.
    Вместо `PORT` укажи последовательный порт платы.

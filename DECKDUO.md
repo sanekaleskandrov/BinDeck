@@ -1,0 +1,38 @@
+# DeckDuo 0.2.0-beta.1 · Cardputer ADV
+
+[Русский](DECKDUO.ru.md) · [Download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.1) · [Try the menu](https://sanekaleskandrov.github.io/screenshots/)
+
+## Update an existing installation
+
+`DeckDuo.bin` is an ESP32-S3 application image for the **8 MiB M5Stack Cardputer ADV**.
+It updates an existing DeckDuo installation. Blank devices also need a bootloader
+and partition table. Copying this file onto a card does not install firmware.
+
+1. Check the SHA-256 against `SHA256SUMS.txt`. Eject the card from Windows,
+   exit USB storage mode and make a full flash backup.
+2. Check the partition table and active slot in your backup. This release
+   targets an already bootable `deckdu` (`ota_1`) partition of size `0x160000`
+   at `0x630000`. Do not use that offset on another layout.
+3. Update just that slot with your existing loader. Never write the image at
+   address `0` or erase the entire chip. It is not a RAM game.
+4. Insert a FAT32 microSD. Choose your language, time and a 2.4 GHz Wi-Fi
+   network or offline mode. Press **5** to revisit setup.
+
+## Controls
+
+**W/S** scroll through `/Firmware` with full-screen game backgrounds.
+**Enter** verifies and starts the game. **A/D** switch sections, **1** returns
+to games, and **R** rescans. `GD-RAM.bin` is a separate game. No level installer
+is built into the firmware.
+
+- **3** — Wi-Fi. The device stores the profile locally.
+- **4** — [Game Store](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
+  Select a game and press **Enter** twice. GitHub is the default source.
+  **R** retries transfers, **D** enables optional LAN transfers via DeckData.
+  Existing saves stay on the card.
+- **6** — [Remote Play for Windows](RemotePlay/). Extract `RemotePlay-Windows.zip`
+  on the PC. Requires Python 3.13+ with OpenSSL PSK support.
+
+Build, ESP32-S3 image, desktop menu navigation, store fixtures and PC-to-PC
+stream tests passed. Boot, Wi-Fi, large transfers and RAM handoff still need
+verification on the handheld.
