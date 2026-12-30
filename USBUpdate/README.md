@@ -1,6 +1,6 @@
 # DeckDuo USB Update · Windows
 
-For **K132-Adv with DeckDuo beta 14 running in the `deckdu` slot** and the
+For **K132-Adv with DeckDuo beta 14 or newer running in the `deckdu` slot** and the
 matching 8 MiB Bruce/DeckDuo layout. This is an updater, not a first install.
 The [app channel](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps)
 also delivers the browser separately over Wi-Fi.
@@ -25,7 +25,7 @@ Keep `../Cardputer-Backups` private. Do not disconnect the board during a write.
 
 ## По-русски
 
-Для **Cardputer ADV K132-Adv с установленной beta 14** и разметкой Bruce/DeckDuo
+Для **Cardputer ADV K132-Adv с установленной beta 14 или новее** и разметкой Bruce/DeckDuo
 на 8 МиБ. Скачай всю папку `USBUpdate`, открой в ней PowerShell. В командах
 выше подставь порт и серийный номер из `list_ports`. Выйди из режима
 USB-накопителя, отключи съёмные диски и оставь устройство в главном меню.

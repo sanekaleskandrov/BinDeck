@@ -1,4 +1,4 @@
-"""Read-only preflight for this local DeckDuo beta 14 build on Cardputer ADV."""
+"""Read-only preflight for DeckDuo beta 15 on Cardputer ADV."""
 import argparse
 from hashlib import sha256
 from pathlib import Path
@@ -7,8 +7,8 @@ import zlib
 
 
 BOARD = "K132-Adv"
-VERSION = "0.2.0-beta.14"
-IMAGE_SHA256 = "bd8ffeafa233a1ddd295b47516751d914014266d7cb47db3c1d9ce06f08c26e9"
+VERSION = "0.2.0-beta.15"
+IMAGE_SHA256 = "de1ac0721eaf1b57c069d96cabdbdb9f976ba0abd06431a829ebb4c45ef5daac"
 # The reference table has exactly two OTA apps. Match the entire partition
 # sector before interpreting its offsets or the OTA sequence numbers.
 TABLE_SHA256 = "69616eac05aac618eada7167765302982cf03ecbfbb6b066bced742253d0c73a"

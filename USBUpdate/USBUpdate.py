@@ -38,7 +38,7 @@ def ensure(port,serial_id):
     # Refuse even a different removable disk rather than reset a mounted card.
     subprocess.run(['powershell.exe','-NoProfile','-Command',
         "$ErrorActionPreference='Stop'\n"
-        "if(Get-CimInstance Win32_LogicalDisk | Where-Object { $_.DriveType -eq 2 -or $_.VolumeName -eq 'CARDPUTER' -or $_.VolumeSerialNumber -eq '54239B19' }) {exit 4}\n"
+        "if(Get-CimInstance Win32_LogicalDisk | Where-Object { $_.DriveType -eq 2 -or $_.VolumeName -eq 'CARDPUTER' }) {exit 4}\n"
         "if(Get-Disk | Where-Object { $_.BusType -in 'USB','SD','MMC' }) {exit 5}"],check=True)
 
 def status(port):
