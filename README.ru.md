@@ -2,6 +2,8 @@
 
 [English](README.md) · **Русский**
 
+[Канал DeckDuo beta 14: приложения и браузер](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [Обновление по USB](USBUpdate/)
+
 [DeckDuo 0.2.0-beta.9](DECKDUO.ru.md) · [Интерактивное меню и геймплей](https://sanekaleskandrov.github.io/ru/screenshots/) · [Медиа](Media/README.ru.md) · [Remote Play для Windows](RemotePlay/README.ru.md)
 
 [Устройства и портирование](https://sanekaleskandrov.github.io/ru/devices/) · [Проверка beta 9](check_update.py) · [Сообщить об ошибке](https://github.com/sanekaleskandrov/BinDeck/issues/new?template=bug_ru.yml)
