@@ -25,7 +25,9 @@ and FFmpeg (or install `python -m pip install imageio-ffmpeg`):
 python convert_video.py "My video.mp4" CLIP.MP4
 ```
 
-Copy `CLIP.MP4` to `/MEDIA`. Output: 240 × 134, 10 fps, 22.05 kHz mono.
+Copy `CLIP.MP4` to `/MEDIA`. Output: up to 240 × 134, 10 fps, 22.05 kHz mono.
+Portrait clips rotate clockwise without cropping or stretching. Landscape clips
+stay horizontal. Reconvert older letterboxed clips from the original source.
 [Download ten ready-to-play clips](https://github.com/sanekaleskandrov/BinDeck/releases/download/v0.2.0-beta.5/DeckDuo-Cardputer-Media.zip).
 Decoding tested on desktop; device frame rate and speaker output pending.
 

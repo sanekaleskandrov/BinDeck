@@ -188,18 +188,19 @@ class Windows:
             time.sleep(.07)
 
 
-def serve(host, fps):
+def serve(host, fps, app=None):
     if not private(host):
         raise SystemExit('Specify your private LAN IPv4 with --host.')
-    windows = Windows()
+    windows = app or Windows()
     pin = f'{secrets.randbelow(10**10):010d}'
     tls = context(pin.encode('ascii'))
     with socket.socket(socket.AF_INET, socket.SOCK_DGRAM) as discovery, socket.socket() as listener:
         discovery.bind(('', PORT))
         listener.bind((host, PORT))
         listener.listen(1)
-        print(f'DeckDuo Remote Play | {host} | 6 on Cardputer | code: {pin[:5]} {pin[5:]}')
-        print('F8 starts screen sharing in your game. G0 / F12 ends it. Ctrl+C cancels.', flush=True)
+        name = 'DeckApps | 2 on Cardputer' if app else 'Remote Play | 6 on Cardputer'
+        print(f'DeckDuo {name} | {host} | code: {pin[:5]} {pin[5:]}')
+        print('G0 to disconnect.' if app else 'F8 starts screen sharing in your game. G0 / F12 ends it. Ctrl+C cancels.', flush=True)
         expires, attempts = time.monotonic() + 300, 0
         while attempts < 3 and time.monotonic() < expires:
             ready, _, _ = select.select([discovery, listener], [], [], .25)
