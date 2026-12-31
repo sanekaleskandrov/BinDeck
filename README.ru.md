@@ -2,7 +2,7 @@
 
 [English](README.md) · **Русский**
 
-[Канал DeckDuo beta 18: прошивка и приложения](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [Обновление по USB](USBUpdate/)
+[Скачать прошивку DeckDuo beta 18](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.18) · [Канал приложений](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [Обновление по USB](USBUpdate/)
 
 [DeckDuo 0.2.0-beta.9](DECKDUO.ru.md) · [Интерактивное меню и геймплей](https://sanekaleskandrov.github.io/ru/screenshots/) · [Медиа](Media/README.ru.md) · [Remote Play для Windows](RemotePlay/README.ru.md)
 

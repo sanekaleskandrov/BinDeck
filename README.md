@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
-[DeckDuo beta 18: firmware and apps channel](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [USB updater](USBUpdate/)
+[DeckDuo beta 18: download firmware](https://github.com/sanekaleskandrov/BinDeck/releases/tag/v0.2.0-beta.18) · [Apps channel](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [USB updater](USBUpdate/)
 
 [DeckDuo 0.2.0-beta.9](DECKDUO.md) · [Interactive menu and gameplay](https://sanekaleskandrov.github.io/screenshots/) · [Media](Media/) · [Windows Remote Play](RemotePlay/)
 
