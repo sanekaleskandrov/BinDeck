@@ -2,7 +2,7 @@
 
 [English](README.md) · **Русский**
 
-[Канал DeckDuo beta 14: приложения и браузер](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [Обновление по USB](USBUpdate/)
+[Канал DeckDuo beta 18: прошивка и приложения](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [Обновление по USB](USBUpdate/)
 
 [DeckDuo 0.2.0-beta.9](DECKDUO.ru.md) · [Интерактивное меню и геймплей](https://sanekaleskandrov.github.io/ru/screenshots/) · [Медиа](Media/README.ru.md) · [Remote Play для Windows](RemotePlay/README.ru.md)
 
@@ -49,11 +49,11 @@ SA-STATE, BRM-RAM, Signal Grid и VC3D. GD запускается как отд�
 
 ## DeckDuo · Магазин игр
 
-| FR Legends | Buckshot Roulette |
+| Pizzeria Simulator на главном экране | Карточка в магазине |
 |---|---|
-| ![FR Legends](screens/ru-home-frl.png) | ![Buckshot Roulette](screens/ru-home-brm.png) |
-| **Каталог с GitHub** | **Установка Signal Grid** |
-| ![Список игр](screens/store-ru.png) | ![Карточка Signal Grid](screens/install.png) |
+| ![Pizzeria Simulator готова к запуску](screens/ffps-home.png) | [![Pizzeria Simulator в магазине](screens/ffps-store.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/games/FFPS) |
+| **Каталог с GitHub · 23 игры** | **Приложения · 2** |
+| ![Актуальный список игр](screens/store-ru.png) | [![Браузер, Telegram и TikTok](screens/apps.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) |
 | **GTA San Andreas** | **Buckshot Roulette** |
 | ![Установка SA-STATE](screens/sa-ru.png) | ![Установка BRM](screens/roulette.png) |
 | **GTA Vice City** | **Привязка DeckData** |
@@ -61,9 +61,11 @@ SA-STATE, BRM-RAM, Signal Grid и VC3D. GD запускается как отд�
 | **Загрузка и проверка** | **Готово к запуску** |
 | ![Загрузка файлов](screens/downloading.png) | ![Установка завершена](screens/installed.png) |
 
-Это кадры отдельной тестовой сборки DeckDuo на ПК с примером содержимого карты.
-В главном меню **A/D** переключают раздел, **W/S** листают игры, **Enter** запускает игру.
-Нажми **3**, чтобы настроить Wi-Fi, и **4**, чтобы открыть [магазин игр](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md).
+Это кадры DeckDuo на ПК с тестовой картой. **1** — игры, **2** — приложения,
+**3** — Wi-Fi, **4** — [магазин](https://github.com/sanekaleskandrov/Cardputer-Ports/blob/main/store/README.ru.md).
+В магазине нажми **R**, выбери игру клавишами **W/S** и дважды нажми **Enter**.
+На главном экране **W/S** листают игры, **Enter** запускает выбранную.
+[Новые игры и кадры геймплея](https://sanekaleskandrov.github.io/ru/screenshots/#game-ffps).
 В карточке игры **A/D** листают кадры, **Пробел** увеличивает выбранный кадр
 [на весь экран](screens/gallery.png), **Backspace** возвращает назад.
 **GET** — установка на microSD, **ON SD** — файл уже есть, **Local** —

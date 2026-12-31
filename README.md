@@ -2,7 +2,7 @@
 
 **English** · [Русский](README.ru.md)
 
-[DeckDuo beta 14: apps and browser channel](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [USB updater](USBUpdate/)
+[DeckDuo beta 18: firmware and apps channel](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) · [USB updater](USBUpdate/)
 
 [DeckDuo 0.2.0-beta.9](DECKDUO.md) · [Interactive menu and gameplay](https://sanekaleskandrov.github.io/screenshots/) · [Media](Media/) · [Windows Remote Play](RemotePlay/)
 
@@ -49,13 +49,13 @@ Press **6** to stream a Windows game over your home network. Start the
 then press **F8** in the game. Use **G0** or **F12** to disconnect.
 The host requires the DeckDuo development firmware.
 
-## DeckDuo · Game Store preview
+## DeckDuo · Game Store
 
-| FR Legends | Buckshot Roulette |
+| Pizzeria Simulator on the home screen | Store card |
 |---|---|
-| ![FR Legends](screens/home-frl.png) | ![Buckshot Roulette](screens/home-brm.png) |
-| **GitHub catalogue** | **Installing Signal Grid** |
-| ![RAM game catalogue](screens/store.png) | ![Signal Grid details](screens/install.png) |
+| ![Pizzeria Simulator ready to launch](screens/ffps-home.png) | [![Pizzeria Simulator in the store](screens/ffps-store.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/games/FFPS) |
+| **GitHub catalogue · 23 games** | **Applications · 2** |
+| ![Current game catalogue](screens/store.png) | [![Browser, Telegram and TikTok](screens/apps.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) |
 | **GTA San Andreas** | **Buckshot Roulette** |
 | ![SA-STATE installation](screens/san-andreas.png) | ![BRM installation](screens/roulette.png) |
 | **GTA Vice City** | **Pairing with DeckData** |
@@ -63,9 +63,11 @@ The host requires the DeckDuo development firmware.
 | **Downloading and verifying** | **Ready to launch** |
 | ![Data progress](screens/downloading.png) | ![Install complete](screens/installed.png) |
 
-These desktop captures show the separate DeckDuo development build with sample
-card contents. Use **A/D** to switch sections, **W/S** to scroll games and **Enter** to launch. Press
+These desktop captures use a sample card. Press **1** for games, **2** for apps,
 **3** for Wi-Fi and **4** for the [Game Store](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store).
+In the store, press **R** to refresh, select with **W/S** and press **Enter**
+twice to install. On the home screen, **W/S** selects a game and **Enter** launches it.
+[Recent releases and gameplay screenshots](https://sanekaleskandrov.github.io/screenshots/#game-ffps).
 On a game's page use **A/D** to browse the screenshots, **Space** for
 [full screen](screens/gallery.png) and **Backspace** to return.
 **GET** installs a RAM app on microSD, **ON SD** marks an existing file,
