@@ -55,7 +55,7 @@ The host requires the DeckDuo development firmware.
 |---|---|
 | ![Pizzeria Simulator ready to launch](screens/ffps-home.png) | [![Pizzeria Simulator in the store](screens/ffps-store.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/games/FFPS) |
 | **GitHub catalogue · 23 games** | **Applications · 2** |
-| ![Current game catalogue](screens/store.png) | [![Browser, Telegram and TikTok](screens/apps.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) |
+| ![Current game catalogue](screens/store.png) | [![Telegram with test messages](https://raw.githubusercontent.com/sanekaleskandrov/Cardputer-Ports/main/store/v2/apps/screens/telegram.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) |
 | **GTA San Andreas** | **Buckshot Roulette** |
 | ![SA-STATE installation](screens/san-andreas.png) | ![BRM installation](screens/roulette.png) |
 | **GTA Vice City** | **Pairing with DeckData** |

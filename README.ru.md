@@ -53,7 +53,7 @@ SA-STATE, BRM-RAM, Signal Grid и VC3D. GD запускается как отд�
 |---|---|
 | ![Pizzeria Simulator готова к запуску](screens/ffps-home.png) | [![Pizzeria Simulator в магазине](screens/ffps-store.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/games/FFPS) |
 | **Каталог с GitHub · 23 игры** | **Приложения · 2** |
-| ![Актуальный список игр](screens/store-ru.png) | [![Браузер, Telegram и TikTok](screens/apps.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) |
+| ![Актуальный список игр](screens/store-ru.png) | [![Telegram с тестовыми сообщениями](https://raw.githubusercontent.com/sanekaleskandrov/Cardputer-Ports/main/store/v2/apps/screens/telegram.png)](https://github.com/sanekaleskandrov/Cardputer-Ports/tree/main/store/v2/apps) |
 | **GTA San Andreas** | **Buckshot Roulette** |
 | ![Установка SA-STATE](screens/sa-ru.png) | ![Установка BRM](screens/roulette.png) |
 | **GTA Vice City** | **Привязка DeckData** |
